@@ -8,7 +8,8 @@
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
+  border: 3px solid #1473e6;
+  border-radius: 12px;
   background-color: var(--background-color);
 }
 
